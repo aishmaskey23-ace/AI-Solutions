@@ -3,6 +3,12 @@
 ### Stack: HTML5 · CSS3 · JavaScript · PHP · MySQL · XAMPP
 
 ---
+## Live Demo Link : https://ai-solutions-zeta.vercel.app/
+**Note:** This deployment covers the frontend only. Vercel does not support PHP natively, 
+so the backend (PHP + MySQL — including the contact/feedback form and admin login) is not 
+connected in this live version. The full stack runs locally; see [Setup](#setup) below to 
+run it end-to-end.
+
 
 ## 📁 COMPLETE PROJECT STRUCTURE
 
